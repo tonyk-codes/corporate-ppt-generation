@@ -1,0 +1,11 @@
+{
+  "name": "corporate-ppt-generation",
+  "displayName": "Corporate PPT Generation",
+  "version": "1.0.0",
+  "description": "End-to-end Chinese corporate PowerPoint (.pptx) generator that adapts to your company's real slide templates (logo, palette, fonts, cover, header, footer, closing slide), enforces consulting SCR rigor, humanizes Chinese executive copy, fetches vector icons via MCP, and runs cross-platform visual anti-slop QA.",
+  "suggestedPrompts": [
+    "Set up my company PPT style from these finished PowerPoint samples",
+    "Turn this business report into an executive Chinese corporate PPTX matching our company template",
+    "Audit and polish this Chinese corporate PowerPoint deck to remove AI-template clutter"
+  ]
+}

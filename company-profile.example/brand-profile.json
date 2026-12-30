@@ -1,0 +1,122 @@
+{
+  "status": "confirmed",
+  "company_name": "示例科技有限公司 (Example Tech Co., Ltd.)",
+  "source_samples": [
+    "Q4_Executive_Review_Sample.pptx",
+    "Annual_Strategy_Template.pptx"
+  ],
+  "canvas": {
+    "width_in": 13.333,
+    "height_in": 7.5,
+    "aspect_ratio": "16:9",
+    "margins_in": {
+      "top": 0.35,
+      "right": 0.55,
+      "bottom": 0.5,
+      "left": 0.55
+    }
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F5F7FA",
+    "primary": "#0B3D91",
+    "secondary": "#1E5BB8",
+    "accent": "#C8372D",
+    "text_primary": "#111827",
+    "text_secondary": "#374151",
+    "text_muted": "#6B7280",
+    "border": "#D1D5DB",
+    "chart_palette": [
+      "#0B3D91",
+      "#C8372D",
+      "#2E7D6B",
+      "#64748B",
+      "#94A3B8",
+      "#CBD5E1"
+    ]
+  },
+  "typography": {
+    "cjk_font": "Microsoft YaHei",
+    "latin_font": "Arial",
+    "linux_fallback_font": "Noto Sans CJK SC",
+    "scale_pt": {
+      "cover_title": 34,
+      "cover_subtitle": 18,
+      "divider_title": 28,
+      "slide_title": 21,
+      "section_heading": 15,
+      "body": 12,
+      "table_header": 11,
+      "table_body": 10.5,
+      "kpi_number": 28,
+      "kpi_label": 11,
+      "so_what": 12,
+      "footer": 8.5,
+      "page_number": 9
+    }
+  },
+  "logos": {
+    "primary_path": "company-profile/assets/logo_primary.png",
+    "inverse_path": "company-profile/assets/logo_inverse.png",
+    "placements": {
+      "cover": { "x": 0.6, "y": 0.5, "w": 1.6, "h": 0.48 },
+      "content": { "x": 11.45, "y": 0.28, "w": 1.33, "h": 0.4 },
+      "closing": { "x": 0.6, "y": 0.5, "w": 1.6, "h": 0.48 }
+    }
+  },
+  "header": {
+    "enabled": true,
+    "kicker_style": "uppercase_muted",
+    "title_box": { "x": 0.55, "y": 0.32, "w": 10.5, "h": 0.72 },
+    "divider_line": {
+      "enabled": true,
+      "y": 1.12,
+      "color": "#D1D5DB",
+      "width_pt": 0.75
+    }
+  },
+  "footer": {
+    "enabled": true,
+    "y": 7.08,
+    "text": "示例科技有限公司 · 内部汇报材料",
+    "confidentiality_text": "内部资料 · 请勿外传",
+    "color": "#6B7280",
+    "font_size_pt": 8.5,
+    "page_number": {
+      "enabled": true,
+      "x": 12.25,
+      "y": 7.08,
+      "w": 0.53,
+      "h": 0.25,
+      "align": "right",
+      "show_on_cover": false,
+      "show_on_closing": false
+    }
+  },
+  "cover_slide": {
+    "background_type": "solid",
+    "background_color": "#0B3D91",
+    "text_color": "#FFFFFF",
+    "title_box": { "x": 0.75, "y": 2.25, "w": 11.2, "h": 1.6 },
+    "subtitle_box": { "x": 0.75, "y": 4.0, "w": 10.0, "h": 0.8 },
+    "meta_box": { "x": 0.75, "y": 6.2, "w": 7.0, "h": 0.7 }
+  },
+  "divider_slide": {
+    "enabled": true,
+    "background_color": "#0B3D91",
+    "text_color": "#FFFFFF",
+    "title_box": { "x": 0.9, "y": 2.8, "w": 11.0, "h": 1.2 }
+  },
+  "closing_slide": {
+    "background_color": "#0B3D91",
+    "text_color": "#FFFFFF",
+    "headline_text": "谢谢聆听",
+    "subtext": "欢迎交流与指正",
+    "contact_box": { "x": 0.75, "y": 6.1, "w": 7.5, "h": 0.65 }
+  },
+  "icon_style": {
+    "prefix": "tabler",
+    "default_color": "#0B3D91",
+    "cache_dir": "company-profile/icons-cache"
+  }
+}

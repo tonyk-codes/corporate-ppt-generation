@@ -1,0 +1,9 @@
+{
+  "name": "corporate-ppt-generation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single consolidated skill for Chinese corporate PowerPoint (.pptx) generation adapted to company brand templates.",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}

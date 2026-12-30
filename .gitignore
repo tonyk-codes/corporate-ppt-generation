@@ -1,0 +1,29 @@
+# Company-specific private templates, extracted logos, and local brand profiles
+company-profile/
+
+# Node & Python dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated decks, build artifacts, and QA renders
+output/
+build/
+dist/
+renders/
+qa/
+*.pptx
+*.pdf
+!company-profile.example/**
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
